@@ -1,3 +1,17 @@
+### NPM Scripts
+
+`npm start`
+Runs webpack-dev-server with hot reload
+
+`npm run build`
+Creates production ready application into /build folder
+
+`npm run elint`
+Run & Summarise the linting process
+
+`npm run slint`
+Run the style lint process
+
 ## Developer Installation
 
 cd to your working directory (ours is ~/node) and do the following. Clone the directory,
